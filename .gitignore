@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# SQLite database files (never commit local dev data)
+*.db
+*.sqlite3
+
+# Environment variables / secrets
+.env
+
+# Flask-Migrate is committed (it's schema history), but instance folders are not
+instance/
+
+# IDE / OS cruft
+.vscode/
+.idea/
+.DS_Store
+
+# Test / coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
